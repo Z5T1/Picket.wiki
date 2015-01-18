@@ -11,7 +11,7 @@ Once you have the binaries for Picket, there are a few additional steps required
 * interface - The interface to listen for packets on. In most cases, this should be set to your primary network interface.
 * server_command - The command to use to start the Minecraft server. For a vanilla server, "java -jar -Xmx512M minecraft_server.1.7.9.jar nogui" should be sufficient.
 
-It is important to note that Picket does not provide a Minecraft server jar file. These are copyrighted and can only be obtained from [minecraft.net](minecraft.net).
+It is important to note that Picket does not provide a Minecraft server jar file. You must provide the jar file yourself.
 
 ## Starting Picket
 To start picket, we use [picket_runscript.sh](https://github.com/Z5T1/Picket/blob/master/picket_runscript.sh).
