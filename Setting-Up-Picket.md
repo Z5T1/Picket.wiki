@@ -6,7 +6,7 @@ Currently, the only way to get Picket is to compile it from source. A page expla
 ## Configuring Picket
 Once you have the binaries for Picket, there are a few additional steps required to configure it. First, it will probably be necessary to edit the config. The main config for Picket is stored in the file [picket.config](https://github.com/Z5T1/Picket/blob/master/picket.config), which has the following fields:
 
-* plugins - A comma separated list of plugins to load. Only plugins listed here will be loaded. Each plugin name should be the name of the .so file in the plugins directory, without the extension (e.g. to load "foo.so", you would add "foo" to the list of plugins).
+* plugins - A comma separated list of plugins to load. Only plugins listed here will be loaded. Each plugin name should be the name of the .so file in the plugins directory, without the extension (e.g. to load "plugins/foo.so", you would add "foo" to the list of plugins).
 * max_players - The maximum number of players allowed to connect. This should be the same as max-players in server.properties.
 * port - The port the Minecraft server is set to run on. This tells Picket what port to listen on.
 * screen - The screen to run the Minecraft server in. If you are running multiple instances of picket, make sure each instance is set to run in a different screen.
