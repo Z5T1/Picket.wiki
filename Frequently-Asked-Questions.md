@@ -1,7 +1,7 @@
 ## Contents
 [What is Picket?](https://github.com/Z5T1/Picket/wiki/Frequently-Asked-Questions#what-is-picket)  
-[How does Picket Work?](https://github.com/Z5T1/Picket/wiki/Frequently-Asked-Questions#how-does-picket-work)
-[Why is Picket Linux Only?](https://github.com/Z5T1/Picket/wiki/Frequently-Asked-Questions#why-is-picket-linux-only)
+[How does Picket Work?](https://github.com/Z5T1/Picket/wiki/Frequently-Asked-Questions#how-does-picket-work)  
+[Why is Picket Linux Only?](https://github.com/Z5T1/Picket/wiki/Frequently-Asked-Questions#why-is-picket-linux-only)  
 
 ### What is Picket?
 Picket is a plugin system written in C for the popular sandbox game, Minecraft.
