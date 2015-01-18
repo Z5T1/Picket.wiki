@@ -1,5 +1,3 @@
-# Setting Up Picket
-
 ## Getting the Files
 Currently, the only way to get Picket is to compile it from source. A page explaining how to do that will be written sometime in the nearish future.
 
