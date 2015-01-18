@@ -7,5 +7,5 @@ Picket is a plugin system written in C for the popular sandbox game, Minecraft. 
 
 ## Contents
 * FAQ
-* Setting up Picket
+* [Setting up Picket](https://github.com/Z5T1/Picket/wiki/Setting-Up-Picket)
 * Writing plugins
