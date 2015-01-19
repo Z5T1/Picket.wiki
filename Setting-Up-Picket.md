@@ -13,12 +13,12 @@ Once you have the binaries for Picket, there are a few additional steps required
 * interface - The interface to listen for packets on. In most cases, this should be set to your primary network interface.
 * server_command - The command to use to start the Minecraft server. For a vanilla server, `java -jar -Xmx512M minecraft_server.1.7.9.jar nogui` should be sufficient.
 
-It is important to note that Picket does not provide a Minecraft server jar file. You must provide the jar file yourself.
+It is important to note that Picket does not provide a Minecraft server jar file. You must provide the jar file yourself. Additionally, you *must* set your server to offline mode. Otherwise, the packets will be encrypted and Picket won't be able to listen.
 
-Once you've edited the config to your liking, one final step of is required: you must run `./picket_runscript setup` as root. This gives Picket permission to monitor network traffic. Otherwise, only root could monitor the traffic, and I have a feeling you don't want to run Picket as root ;).
+Once you've edited the config to meet your needs, one final step of is required: you must run `./picket_runscript setup` as root. This gives Picket permission to monitor network traffic. Otherwise, only root could monitor the traffic, and I have a feeling you don't want to run Picket as root ;).
 
 ## Starting Picket
-Once that is all done, we use the convenient [picket_runscript.sh](https://github.com/Z5T1/Picket/blob/master/picket_runscript.sh) to start and stop the server and Picket. To start Picket and the server, run `./picket_runscript.sh start`. This starts **both** Picket and the Minecraft server. To stop Picket, kill the process (^c is your friend). To stop the Minecraft server, run `./picket_runscript.sh stop`. To start Picket without starting the Minecraft server, run `./picket_runscript.sh start-picket`.  
+Once that is all done, we use the convenient [picket_runscript.sh](https://github.com/Z5T1/Picket/blob/master/picket_runscript.sh) to start and stop the server and Picket. To start Picket and the server, run `./picket_runscript.sh start`. This starts *both* Picket *and* the Minecraft server. To stop Picket, kill the process (^c is your friend). To stop the Minecraft server, run `./picket_runscript.sh stop`. To start Picket without starting the Minecraft server, run `./picket_runscript.sh start-picket`.  
 
 If that was a bit much to digest, then take away the following:
 * To start Picket, run `./picket_runscript.sh start`.
